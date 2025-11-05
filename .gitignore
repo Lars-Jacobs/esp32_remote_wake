@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.old
+
+.vscode/settings.json
+
+# Sensitive credentials - DO NOT COMMIT
+main/credentials.h
